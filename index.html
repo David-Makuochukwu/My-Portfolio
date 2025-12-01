@@ -1,0 +1,210 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Makuochukwu David — Full‑Stack Developer</title>
+  <meta name="description" content="Portfolio of Makuochukwu David — Full‑stack developer. Builds real world solutions using modern web tech." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">Makuochukwu <span class="accent">David</span></div>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links" data-visible="false">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <ul id="nav-links">
+      </ul>
+
+      <div class="menu-btn">&#9776;</div>
+
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <h1>Hi — I’m <strong>Makuochukwu David</strong></h1>
+        <p class="lead">Full‑stack developer who builds websites that solve real‑world problems. I’m motivated by turning complex challenges into simple, reliable software.</p>
+        <p class="cta-row">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </p>
+      </div>
+      <div class="hero-right">
+        <div class="device-mock">
+          <div class="mock-header">Projects</div>
+          <ul class="mock-list">
+            <li><strong>My Shop</strong> <span class="chip inprogress">In progress</span></li>
+            <li><strong>Love Calculator</strong> <span class="chip">Side project</span></li>
+            <li><strong>Arithmetic Solver</strong> <span class="chip">Web app</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <h2>About</h2>
+      <p>I’m a full‑stack developer focused on building practical web solutions. I thrive on solving real problems — from improving vendor workflows to building educational tools. I work primarily with HTML, CSS and JavaScript, and I’m adding Firebase for backend services soon.</p>
+      <div class="skills">
+        <div class="skill">
+          <h3>Core stack</h3>
+          <p>HTML • CSS • JavaScript • Git</p>
+        </div>
+        <div class="skill">
+          <h3>Specialties</h3>
+          <p>Responsive design, interactive UI, frontend architecture, client-side forms</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects container" id="projects">
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+        <!-- My Shop -->
+        <article class="project-card highlight">
+          <div class="card-header">
+            <h3>My Shop</h3>
+            <span class="status inprogress">In progress</span>
+          </div>
+          <p class="muted">An ecommerce platform designed to help vendors manage inventory and avoid the need to repost items every 24 hours. Frontend is complete; backend (Firebase) coming next.</p>
+          <ul class="project-meta">
+            <li>Role: Frontend developer</li>
+            <li>Stack: HTML, CSS, JavaScript (Firebase soon)</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn" href="#">Live preview (frontend)</a>
+            <a class="btn ghost" href="#">Repository</a>
+          </div>
+        </article>
+
+        <!-- Love Calculator -->
+        <article class="project-card">
+          <div class="card-header">
+            <h3>Love Calculator</h3>
+            <span class="status small">Side project</span>
+          </div>
+          <p class="muted">A playful app that shows a hypothetical compatibility percentage between two names — a lightweight JS exercise in string handling and UI state.</p>
+          <ul class="project-meta">
+            <li>Role: Solo</li>
+            <li>Stack: HTML, CSS, JavaScript</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn" href="#">Try it</a>
+            <a class="btn ghost" href="#">Source</a>
+          </div>
+        </article>
+
+        <!-- Arithmetic Solver -->
+        <article class="project-card">
+          <div class="card-header">
+            <h3>Arithmetic Solver</h3>
+            <span class="status small">Web app</span>
+          </div>
+          <p class="muted">A student-friendly app for solving common math tasks (area of circle, perimeter, simple algebra). Built as a responsive web page to aid learning.</p>
+          <ul class="project-meta">
+            <li>Role: Developer</li>
+            <li>Stack: HTML, CSS, JavaScript</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn" href="#">Open</a>
+            <a class="btn ghost" href="#">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <h2>Contact</h2>
+      <p>If you have a project or opportunity, send a quick message below.</p>
+
+      <form id="contact-form" class="contact-form" autocomplete="on">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="david@gmail.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button class="btn primary" type="submit">Send message</button>
+          <div id="form-status" role="status" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <aside class="contact-info">
+        <p><strong>Email</strong><br>makuochukwu78@gmail.com</p>
+        <p><strong>Location</strong><br>Abuja, Nigeria</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="brand-small">Makuochukwu <span class="accent">David</span></div>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="lang-logos container" aria-hidden="false">
+      <p class="muted">Programming languages & tools</p>
+      <div class="logos">
+        <!-- HTML SVG -->
+        <div class="logo" title="HTML">
+          <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#E44D26" d="M19 2l9 101 35 13 35-13 9-101z"/>
+            <path fill="#F16529" d="M64 116l28-10 8-90H64z"/>
+            <path fill="#EBEBEB" d="M64 66.5H47l1 11h15zM64 40.5h-24l1 11h23z"/>
+            <path fill="#fff" d="M64 110l-25-9-2-22h11l1 8 15 6 15-6 1-8h11l-2 22z"/>
+          </svg>
+          <span>HTML</span>
+        </div>
+
+        <!-- CSS SVG -->
+        <div class="logo" title="CSS">
+          <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#1572B6" d="M19 2l9 101 35 13 35-13 9-101z"/>
+            <path fill="#33A9DC" d="M64 116l28-10 8-90H64z"/>
+            <path fill="#fff" d="M64 66.5H47l1 11h15zM64 40.5h-24l1 11h23z"/>
+          </svg>
+          <span>CSS</span>
+        </div>
+
+        <!-- JS SVG -->
+        <div class="logo" title="JavaScript">
+          <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="128" height="128" rx="16" fill="#F7DF1E"/>
+            <path d="M82 95c1 5 6 8 12 6 6-2 8-6 9-10 0-1-3-1-3 1-1 2-2 5-7 6-4 1-6-1-6-5 0-4 3-6 9-6 5 0 8 0 11-3 2-3 3-7 1-12-2-5-7-8-12-7-4 0-7 1-10 4l2 6c2-2 4-3 7-3 4 0 6 2 7 5 1 3 0 6-1 7-2 2-4 2-9 2-7 0-11 3-12 9-2 6 1 13 9 15zM46 95c1 5 6 8 12 6 6-2 9-6 9-10 0-1-3-1-3 1-1 2-2 5-7 6-4 1-6-1-6-5 0-4 3-6 9-6 5 0 8 0 11-3 2-3 3-7 1-12-2-5-7-8-12-7-4 0-7 1-10 4l2 6c2-2 4-3 7-3 4 0 6 2 7 5 1 3 0 6-1 7-2 2-4 2-9 2-7 0-11 3-12 9-2 6 1 13 9 15z"/>
+          </svg>
+          <span>JavaScript</span>
+        </div>
+
+        <!-- Git SVG -->
+        <div class="logo" title="Git">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#F05032" d="M10.9 2.1L21.9 13.1l-2.8 2.8-8.2-8.2-5.5 5.5 8.2 8.2-2.8 2.8L2.1 13.1z"/>
+          </svg>
+          <span>Git</span>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="container footer-bottom">
+      <p class="muted">© <span id="year"></span> Makuochukwu David — Built with HTML, CSS & JavaScript. Firebase integration coming soon.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
